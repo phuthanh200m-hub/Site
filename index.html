@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Megumi Fushiguro</title>
+    <style>
+        body {
+            background: #0b0f1a;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .panel {
+            width: 360px;
+            background: #11162a;
+            border-radius: 14px;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+            border: 1px solid #1a2040;
+        }
+
+        .profile-img-container {
+            position: relative;
+            text-align: center;
+        }
+
+        .panel img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #3b82f6;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        .name {
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 5px 0;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .status {
+            text-align: center;
+            font-size: 13px;
+            color: #10b981; /* Màu xanh lá status */
+            margin-bottom: 20px;
+        }
+
+        .social-links {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .social-item {
+            background: #1a2040;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            text-decoration: none;
+            color: #fff;
+            font-size: 14px;
+            transition: 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .social-item:hover {
+            background: #252d5a;
+            border-color: #3b82f6;
+        }
+
+        .skill-box {
+            background: #161c36;
+            padding: 12px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .skill-box label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin-bottom: 8px;
+            color: #a0aec0;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 6px;
+            background: #0b0f1a;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            border-radius: 10px;
+        }
+
+        .footer-text {
+            text-align: center;
+            font-size: 11px;
+            margin-top: 20px;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+
+<div class="panel">
+    <!-- Ảnh Đại Diện -->
+    <div class="profile-img-container">
+        <!-- Bạn thay link ảnh vào đây -->
+        <img src="https://i.pinimg.com" alt="Profile">
+    </div>
+
+    <!-- Thông Tin -->
+    <div class="name">Megumi Fushiguro</div>
+    <div class="status">● Đang hoạt động</div>
+
+    <!-- Nút Liên Kết -->
+    <div class="social-links">
+        <a href="#" class="social-item">Facebook</a>
+        <a href="#" class="social-item">Instagram</a>
+        <a href="#" class="social-item">GitHub</a>
+        <a href="#" class="social-item">Portfolio</a>
+    </div>
+
+    <!-- Kỹ Năng / Thông số (Thay thế Slider cũ) -->
+    <div class="skill-box">
+        <label>Design <span>85%</span></label>
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: 85%"></div>
+        </div>
+    </div>
+
+    <div class="skill-box">
+        <label>Coding <span>70%</span></label>
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: 70%"></div>
+        </div>
+    </div>
+
+    <div class="skill-box">
+        <label>Gaming <span>99%</span></label>
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: 99%"></div>
+        </div>
+    </div>
+
+    <div class="footer-text">© 2024 Created by Fushiguro</div>
+</div>
+
+</body>
+</html>
